@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Food & Culture - Hidden Bangladesh</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/food.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+
+<!-- Navigation Bar -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        Hidden <span>Bangladesh</span>
+    </div>
+
+    <ul class="nav-links">
+
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+
+        <li>
+            <a href="explore.html">Explore Places</a>
+        </li>
+
+        <li>
+            <a href="divisions.html">Divisions</a>
+        </li>
+
+        <li>
+            <a href="food.html" class="active">
+                Food & Culture
+            </a>
+        </li>
+
+        <li>
+            <a href="travel.html">Travel Tips</a>
+        </li>
+
+        <li>
+            <a href="about.html">About</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+<!-- Hero Section -->
+
+<section class="food-hero">
+
+    <div class="food-hero-content">
+
+        <h1>
+            Taste & Traditions of
+            <span>Bangladesh</span>
+        </h1>
+
+        <p>
+            Discover the delicious flavors, colorful traditions and cultural heritage that make Bangladesh unique.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Food Section -->
+
+<section class="food-section">
+
+    <h2>Flavors of Bangladesh</h2>
+
+    <p class="section-intro">
+        From traditional rice dishes to famous street foods, Bangladeshi cuisine is full of rich flavors and traditions.
+    </p>
+
+
+    <!-- Food Filter -->
+
+    <div class="food-filter">
+
+        <button class="food-filter-btn active" data-category="all">
+            All
+        </button>
+
+        <button class="food-filter-btn" data-category="main">
+            Main Course
+        </button>
+
+        <button class="food-filter-btn" data-category="snack">
+            Snacks
+        </button>
+
+        <button class="food-filter-btn" data-category="dessert">
+            Desserts
+        </button>
+
+    </div>
+
+
+    <!-- Food Cards -->
+
+    <div class="food-container">
+
+
+        <!-- Food Card 1 -->
+
+        <div class="food-card" data-category="dessert">
+
+            <img src="images/bhapa-pitha.jpeg" alt="Bhapa Pitha">
+
+            <div class="food-info">
+
+                <span class="food-type">
+                    Dessert
+                </span>
+
+                <h3>Bhapa Pitha</h3>
+
+                <p>
+                    A traditional steamed rice cake made with rice flour, coconut and jaggery.
+                </p>
+
+                <button class="food-details"
+                        data-food="bhapa">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Food Card 2 -->
+
+        <div class="food-card" data-category="main">
+
+            <img src="images/chingri-malai.jpeg"
+                 alt="Chingri Malai Curry">
+
+            <div class="food-info">
+
+                <span class="food-type">
+                    Main Course
+                </span>
+
+                <h3>Chingri Malai Curry</h3>
+
+                <p>
+                    A creamy Bengali shrimp curry prepared with coconut milk and spices.
+                </p>
+
+                <button class="food-details"
+                        data-food="chingri">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Food Card 3 -->
+
+        <div class="food-card" data-category="main">
+
+            <img src="images/beef-kala-bhuna.jpeg"
+                 alt="Beef Kala Bhuna">
+
+            <div class="food-info">
+
+                <span class="food-type">
+                    Main Course
+                </span>
+
+                <h3>Beef Kala Bhuna</h3>
+
+                <p>
+                    A popular slow-cooked beef dish known for its dark color and rich spicy flavor.
+                </p>
+
+                <button class="food-details"
+                        data-food="kala">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Food Card 4 -->
+
+        <div class="food-card" data-category="main">
+
+            <img src="images/panta-ilish.jpeg"
+                 alt="Panta Ilish">
+
+            <div class="food-info">
+
+                <span class="food-type">
+                    Main Course
+                </span>
+
+                <h3>Panta Ilish</h3>
+
+                <p>
+                    A traditional combination of fermented rice, fried hilsa fish and flavorful side dishes.
+                </p>
+
+                <button class="food-details"
+                        data-food="panta">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Food Card 5 -->
+
+        <div class="food-card" data-category="snack">
+
+            <img src="images/fuchka.jpeg"
+                 alt="Fuchka">
+
+            <div class="food-info">
+
+                <span class="food-type">
+                    Snack
+                </span>
+
+                <h3>Fuchka</h3>
+
+                <p>
+                    A popular street food filled with spiced potato, tamarind water and crunchy shells.
+                </p>
+
+                <button class="food-details"
+                        data-food="fuchka">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Food Card 6 -->
+
+        <div class="food-card" data-category="dessert">
+
+            <img src="images/pitha.jpeg"
+                 alt="Traditional Pitha">
+
+            <div class="food-info">
+
+                <span class="food-type">
+                    Dessert
+                </span>
+
+                <h3>Traditional Pitha</h3>
+
+                <p>
+                    Traditional Bengali rice cakes prepared in different shapes, flavors and styles.
+                </p>
+
+                <button class="food-details"
+                        data-food="pitha">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     Culture & Traditions
+======================================== -->
+
+<section class="culture-section">
+
+    <h2>Culture & Traditions</h2>
+
+    <p class="section-intro">
+        Bangladesh has a rich cultural heritage shaped by traditions, festivals, music and craftsmanship.
+    </p>
+
+
+    <div class="culture-container">
+
+
+        <!-- Culture Card 1 -->
+
+        <div class="culture-card" data-culture="dress">
+
+            <div class="culture-icon">
+                <i class="fa-solid fa-shirt"></i>
+            </div>
+
+            <h3>Traditional Dress</h3>
+
+            <p>
+                Saree, Panjabi and other traditional clothing are an important part of Bangladeshi culture.
+            </p>
+
+        </div>
+
+
+        <!-- Culture Card 2 -->
+
+        <div class="culture-card" data-culture="festival">
+
+            <div class="culture-icon">
+                <i class="fa-solid fa-calendar-days"></i>
+            </div>
+
+            <h3>Festivals</h3>
+
+            <p>
+                Pohela Boishakh, Eid and Durga Puja bring people together through celebration.
+            </p>
+
+        </div>
+
+
+        <!-- Culture Card 3 -->
+
+        <div class="culture-card" data-culture="music">
+
+            <div class="culture-icon">
+                <i class="fa-solid fa-music"></i>
+            </div>
+
+            <h3>Music & Dance</h3>
+
+            <p>
+                Baul music and Bengali folk traditions represent the cultural spirit of Bangladesh.
+            </p>
+
+        </div>
+
+
+        <!-- Culture Card 4 -->
+
+        <div class="culture-card" data-culture="craft">
+
+            <div class="culture-icon">
+                <i class="fa-solid fa-palette"></i>
+            </div>
+
+            <h3>Handicrafts</h3>
+
+            <p>
+                Nakshi Kantha, Jamdani and handmade crafts reflect the creativity of Bangladeshi people.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Regional Flavors -->
+
+<section class="regional-section">
+
+    <h2>Regional Flavors</h2>
+
+    <p class="section-intro">
+        Different regions of Bangladesh are known for their own special foods and flavors.
+    </p>
+
+
+    <div class="regional-container">
+
+
+        <div class="regional-card">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>Dhaka</h3>
+
+            <p>Biryani</p>
+
+        </div>
+
+
+        <div class="regional-card">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>Chattogram</h3>
+
+            <p>Mezban</p>
+
+        </div>
+
+
+        <div class="regional-card">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>Sylhet</h3>
+
+            <p>Shatkora Beef</p>
+
+        </div>
+
+
+        <div class="regional-card">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>Rajshahi</h3>
+
+            <p>Mango</p>
+
+        </div>
+
+
+        <div class="regional-card">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>Barishal</h3>
+
+            <p>Hilsa</p>
+
+        </div>
+
+
+        <div class="regional-card">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>Khulna</h3>
+
+            <p>Chui Jhal</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA Section -->
+
+<section class="food-cta">
+
+    <div>
+
+        <h2>
+            Experience the Taste of Bangladesh
+        </h2>
+
+        <p>
+            Explore beautiful destinations and discover the stories behind Bangladesh.
+        </p>
+
+        <a href="explore.html" class="food-cta-btn">
+            <i class="fa-solid fa-compass"></i>
+            Explore Places
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- Footer -->
+
+<footer>
+
+    <div class="footer-container">
+
+
+        <div class="footer-about">
+
+            <h3>
+                Hidden <span>Bangladesh</span>
+            </h3>
+
+            <p>
+                Discover the hidden beauty, culture, food and traditions of Bangladesh.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+
+            <a href="explore.html">Explore Places</a>
+
+            <a href="divisions.html">Divisions</a>
+
+            <a href="food.html">Food & Culture</a>
+
+            <a href="travel.html">Travel Tips</a>
+
+            <a href="about.html">About</a>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                info@hiddenbangladesh.com
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                +880 1234-567890
+            </p>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Bangladesh
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        <p>
+            © 2026 Hidden Bangladesh. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- Food Details Modal -->
+
+<div class="food-modal" id="foodModal">
+
+    <div class="food-modal-content">
+
+        <button class="modal-close" id="modalClose">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2 id="modalTitle">
+            Food
+        </h2>
+
+        <p id="modalText">
+            Food information
+        </p>
+
+    </div>
+
+</div>
+
+
+<script src="js/food.js"></script>
+
+</body>
+</html>

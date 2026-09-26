@@ -1,0 +1,428 @@
+/* Hero Section */
+
+.travel-hero {
+    height: 430px;
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)
+        ),
+        url("../images/travel-hero.jpeg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.travel-hero-content {
+    max-width: 700px;
+    color: white;
+    padding: 20px;
+}
+
+.travel-hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.travel-hero-content h1 span {
+    color: #9bd45c;
+}
+
+.travel-hero-content p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Common Sections */
+
+.tips-section,
+.transport-section {
+    padding: 65px 60px;
+    text-align: center;
+}
+
+.tips-section h2,
+.transport-section h2,
+.checklist-content h2,
+.random-tip-section h2 {
+    color: #164b36;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.section-intro {
+    color: #666;
+    max-width: 650px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+}
+
+/* Travel Tips Cards */
+
+.tips-container {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tip-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 30px 20px;
+    transition: 0.3s;
+}
+
+.tip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px #ddd;
+}
+
+.tip-icon {
+    width: 60px;
+    height: 60px;
+    background-color: #164b36;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 23px;
+}
+
+.tip-card h3 {
+    color: #164b36;
+    margin-bottom: 10px;
+}
+
+.tip-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Checklist Section */
+
+.checklist-section {
+    background-color: #f3f7f1;
+    padding: 65px 20px;
+}
+
+.checklist-content {
+    max-width: 750px;
+    margin: auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px #ddd;
+}
+
+.checklist-content > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Progress */
+
+.progress-box {
+    margin-bottom: 25px;
+}
+
+.progress-text {
+    display: flex;
+    justify-content: space-between;
+    color: #164b36;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #e1e6df;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progressFill {
+    width: 0%;
+    height: 100%;
+    background-color: #164b36;
+    transition: 0.3s;
+}
+
+/* Checklist */
+
+.travel-checklist {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.check-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    background-color: #f3f7f1;
+    border-radius: 5px;
+    color: #444;
+    cursor: pointer;
+}
+
+.check-item input {
+    width: 18px;
+    height: 18px;
+    accent-color: #164b36;
+    cursor: pointer;
+}
+
+.check-item.completed span {
+    text-decoration: line-through;
+    color: #777;
+}
+
+/* Complete Button */
+
+.complete-btn {
+    background-color: #164b36;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.complete-btn:hover {
+    background-color: #0f3828;
+}
+
+.complete-btn i {
+    margin-right: 7px;
+}
+
+/* Transportation */
+
+.transport-section {
+    background-color: white;
+}
+
+.transport-container {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.transport-card {
+    background-color: #f3f7f1;
+    padding: 30px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.transport-card:hover {
+    transform: translateY(-5px);
+    background-color: #e8f0e3;
+}
+
+.transport-card > i {
+    color: #164b36;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.transport-card h3 {
+    color: #164b36;
+    margin-bottom: 10px;
+}
+
+.transport-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Safety Section */
+
+.safety-section {
+    background-color: #164b36;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.safety-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.safety-icon {
+    font-size: 35px;
+    color: #9bd45c;
+    margin-bottom: 15px;
+}
+
+.safety-content h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.safety-content > p {
+    color: #d5dfd9;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.emergency-box {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.emergency-box div {
+    background-color: #255941;
+    padding: 15px 20px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.emergency-box i {
+    color: #9bd45c;
+}
+
+/* Random Travel Tip */
+
+.random-tip-section {
+    padding: 55px 20px;
+    text-align: center;
+    background-color: #f3f7f1;
+}
+
+.random-tip-section p {
+    color: #666;
+    margin: 15px auto 25px;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+.tip-button {
+    border: none;
+    background-color: #164b36;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.tip-button:hover {
+    background-color: #0f3828;
+}
+
+.tip-button i {
+    margin-right: 7px;
+}
+
+/* CTA */
+
+.travel-cta {
+    background-color: #e8f0e3;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.travel-cta h2 {
+    color: #164b36;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.travel-cta p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.travel-cta-btn {
+    display: inline-block;
+    background-color: #164b36;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+}
+
+.travel-cta-btn:hover {
+    background-color: #0f3828;
+}
+
+.travel-cta-btn i {
+    margin-right: 7px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .tips-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .transport-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .travel-hero {
+        height: 400px;
+    }
+
+    .travel-hero-content h1 {
+        font-size: 36px;
+    }
+
+    .tips-section,
+    .transport-section {
+        padding: 45px 20px;
+    }
+
+    .checklist-content {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 550px) {
+    .tips-container,
+    .transport-container {
+        grid-template-columns: 1fr;
+    }
+
+    .travel-hero-content h1 {
+        font-size: 30px;
+    }
+
+    .travel-hero-content p {
+        font-size: 14px;
+    }
+
+    .progress-text {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .emergency-box {
+        flex-direction: column;
+    }
+}

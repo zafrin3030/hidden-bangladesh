@@ -1,0 +1,2188 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Explore Places - Hidden Bangladesh</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/explore.css">
+
+</head>
+
+<body>
+
+
+    <!-- Navigation Bar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Hidden <span>Bangladesh</span>
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="explore.html" class="active">
+                    Explore Places
+                </a>
+            </li>
+
+            <li>
+                <a href="divisions.html">
+                    Divisions
+                </a>
+            </li>
+
+            <li>
+                <a href="food.html">
+                    Food & Culture
+                </a>
+            </li>
+
+            <li>
+                <a href="travel.html">
+                    Travel Tips
+                </a>
+            </li>
+
+            <li>
+                <a href="about.html">
+                    About
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- Explore Hero -->
+
+    <section class="explore-hero">
+
+        <div class="explore-overlay"></div>
+
+        <div class="explore-hero-content">
+
+            <span class="hero-label">
+
+                <i class="fa-solid fa-compass"></i>
+
+                DISCOVER BANGLADESH
+
+            </span>
+
+
+            <h1>
+                Explore Hidden Places
+            </h1>
+
+
+            <p>
+                Discover peaceful destinations, natural wonders
+                and beautiful places beyond the usual tourist spots.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Explore Main -->
+
+    <section class="explore-section">
+
+
+        <!-- Section Heading -->
+
+        <div class="explore-title">
+
+            <span>
+                FIND YOUR NEXT ADVENTURE
+            </span>
+
+
+            <h2>
+                Discover Hidden Gems
+            </h2>
+
+
+            <p>
+                Search, filter and explore beautiful destinations
+                from different parts of Bangladesh.
+            </p>
+
+        </div>
+
+
+        <!-- Search and Filter -->
+
+        <div class="explore-controls">
+
+
+            <!-- Search -->
+
+            <div class="search-area">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search destination or location...">
+
+                </div>
+
+
+                <button id="searchButton">
+
+                    <i class="fa-solid fa-search"></i>
+
+                    Search
+
+                </button>
+
+            </div>
+
+
+            <!-- Filter Heading -->
+
+            <div class="filter-heading">
+
+                <i class="fa-solid fa-sliders"></i>
+
+                <span>
+                    Explore by Category
+                </span>
+
+            </div>
+
+
+            <!-- Categories -->
+
+            <div class="category-area">
+
+
+                <button
+                    class="category-btn active"
+                    data-category="all">
+
+                    <i class="fa-solid fa-layer-group"></i>
+
+                    <span>
+                        All Places
+                    </span>
+
+                </button>
+
+
+                <button
+                    class="category-btn"
+                    data-category="hill">
+
+                    <i class="fa-solid fa-mountain"></i>
+
+                    <span>
+                        Hills
+                    </span>
+
+                </button>
+
+
+                <button
+                    class="category-btn"
+                    data-category="river">
+
+                    <i class="fa-solid fa-water"></i>
+
+                    <span>
+                        Rivers
+                    </span>
+
+                </button>
+
+
+                <button
+                    class="category-btn"
+                    data-category="beach">
+
+                    <i class="fa-solid fa-umbrella-beach"></i>
+
+                    <span>
+                        Beaches
+                    </span>
+
+                </button>
+
+
+                <button
+                    class="category-btn"
+                    data-category="heritage">
+
+                    <i class="fa-solid fa-landmark"></i>
+
+                    <span>
+                        Heritage
+                    </span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Places Heading -->
+
+        <div class="places-heading">
+
+            <div>
+
+                <span>
+                    OUR COLLECTION
+                </span>
+
+
+                <h3 id="placesHeading">
+                    Hidden Gems of Bangladesh
+                </h3>
+
+            </div>
+
+
+            <p id="placeCount">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                12 destinations to explore
+
+            </p>
+
+        </div>
+
+
+        <!-- Places Container -->
+
+        <div class="places-container">
+
+
+            <!-- 1 Ratargul -->
+
+            <div
+                class="place-card"
+                data-category="river"
+                data-division="sylhet">
+
+
+                <div class="place-image">
+
+                    <img
+                        src="images/ratargul.jpeg"
+                        alt="Ratargul Swamp Forest">
+
+
+                    <span class="place-category">
+                        River
+                    </span>
+
+                </div>
+
+
+                <div class="place-info">
+
+                    <span class="place-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Sylhet
+
+                    </span>
+
+
+                    <h3>
+                        Ratargul Swamp Forest
+                    </h3>
+
+
+                    <p>
+                        A beautiful freshwater swamp forest
+                        surrounded by water and greenery.
+                    </p>
+
+
+                    <button
+                        class="details-btn"
+                        data-name="Ratargul Swamp Forest"
+                        data-location="Sylhet"
+                        data-type="Natural"
+                        data-time="June to September"
+                        data-description="Ratargul Swamp Forest is a beautiful freshwater swamp forest surrounded by water and greenery. It is one of the peaceful natural destinations of Bangladesh.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 2 Tanguar Haor -->
+
+            <div
+                class="place-card"
+                data-category="river"
+                data-division="sylhet">
+
+
+                <div class="place-image">
+
+                    <img
+                        src="images/tanguar-haor.jpeg"
+                        alt="Tanguar Haor">
+
+
+                    <span class="place-category">
+                        River
+                    </span>
+
+                </div>
+
+
+                <div class="place-info">
+
+                    <span class="place-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Sunamganj
+
+                    </span>
+
+
+                    <h3>
+                        Tanguar Haor
+                    </h3>
+
+
+                    <p>
+                        A vast wetland known for birds,
+                        water and natural scenery.
+                    </p>
+
+
+                    <button
+                        class="details-btn"
+                        data-name="Tanguar Haor"
+                        data-location="Sunamganj"
+                        data-type="Wetland"
+                        data-time="June to September"
+                        data-description="Tanguar Haor is a vast wetland known for its beautiful water scenery, birds and peaceful natural environment.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 3 Panam City -->
+
+            <div
+                class="place-card"
+                data-category="heritage"
+                data-division="dhaka">
+
+
+                <div class="place-image">
+
+                    <img
+                        src="images/panam-city.jpeg"
+                        alt="Panam City">
+
+
+                    <span class="place-category">
+                        Heritage
+                    </span>
+
+                </div>
+
+
+                <div class="place-info">
+
+                    <span class="place-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Sonargaon
+
+                    </span>
+
+
+                    <h3>
+                        Panam City
+                    </h3>
+
+
+                    <p>
+                        A historic destination with beautiful
+                        old buildings and architecture.
+                    </p>
+
+
+                    <button
+                        class="details-btn"
+                        data-name="Panam City"
+                        data-location="Sonargaon"
+                        data-type="Heritage"
+                        data-time="November to February"
+                        data-description="Panam City is a historic destination famous for its old buildings, traditional architecture and cultural heritage.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 4 Nijhum Dwip -->
+
+            <div
+                class="place-card"
+                data-category="beach"
+                data-division="chattogram">
+
+
+                <div class="place-image">
+
+                    <img
+                        src="images/nijhum-dwip.jpeg"
+                        alt="Nijhum Dwip">
+
+
+                    <span class="place-category">
+                        Beach
+                    </span>
+
+                </div>
+
+
+                <div class="place-info">
+
+                    <span class="place-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Noakhali
+
+                    </span>
+
+
+                    <h3>
+                        Nijhum Dwip
+                    </h3>
+
+
+                    <p>
+                        A peaceful island surrounded by
+                        natural beauty and quiet beaches.
+                    </p>
+
+
+                    <button
+                        class="details-btn"
+                        data-name="Nijhum Dwip"
+                        data-location="Noakhali"
+                        data-type="Island"
+                        data-time="November to March"
+                        data-description="Nijhum Dwip is a peaceful island surrounded by natural beauty, quiet beaches and open landscapes.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 5 Madhabkunda -->
+
+            <div
+                class="place-card"
+                data-category="hill"
+                data-division="sylhet">
+
+
+                <div class="place-image">
+
+                    <img
+                        src="images/madhabkunda.jpeg"
+                        alt="Madhabkunda Waterfall">
+
+
+                    <span class="place-category">
+                        Hills
+                    </span>
+
+                </div>
+
+
+                <div class="place-info">
+
+                    <span class="place-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Moulvibazar
+
+                    </span>
+
+
+                    <h3>
+                        Madhabkunda Waterfall
+                    </h3>
+
+
+                    <p>
+                        A beautiful waterfall surrounded
+                        by green hills and nature.
+                    </p>
+
+
+                    <button
+                        class="details-btn"
+                        data-name="Madhabkunda Waterfall"
+                        data-location="Moulvibazar"
+                        data-type="Waterfall"
+                        data-time="June to September"
+                        data-description="Madhabkunda Waterfall is a beautiful natural waterfall surrounded by green hills, rocks and peaceful scenery.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 6 Kuakata -->
+
+            <div
+                class="place-card"
+                data-category="beach"
+                data-division="barishal">
+
+
+                <div class="place-image">
+
+                    <img
+                        src="images/kuakata.jpeg"
+                        alt="Kuakata">
+
+
+                    <span class="place-category">
+                        Beach
+                    </span>
+
+                </div>
+
+
+                <div class="place-info">
+
+                    <span class="place-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Patuakhali
+
+                    </span>
+
+
+                    <h3>
+                        Kuakata
+                    </h3>
+
+
+                    <p>
+                        A coastal destination with beautiful
+                        views of the sea and sky.
+                    </p>
+
+
+                    <button
+                        class="details-btn"
+                        data-name="Kuakata"
+                        data-location="Patuakhali"
+                        data-type="Beach"
+                        data-time="November to March"
+                        data-description="Kuakata is a beautiful coastal destination known for its sea views, open beach and peaceful natural surroundings.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- 7 Sajek -->
+
+            <div
+                class="place-card"
+                data-category="hill"
+                data-division="chattogram">
+
+
+                <div class="place-image">
+
+                    <img
+                        src="images/sajek.jpeg"
+                        alt="Sajek Valley">
+
+
+                    <span class="place-category">
+                        Hills
+                    </span>
+
+                </div>
+
+
+                <div class="place-info">
+
+                    <span class="place-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Rangamati
+
+                    </span>
+
+
+                    <h3>
+                        Sajek Valley
+                    </h3>
+
+
+                    <p>
+                        A scenic hill destination surrounded
+                        by clouds and green valleys.
+                    </p>
+
+
+                    <button
+                        class="details-btn"
+                        data-name="Sajek Valley"
+                        data-location="Rangamati"
+                        data-type="Hill"
+                        data-time="October to March"
+                        data-description="Sajek Valley is a scenic hill destination known for green valleys, clouds, mountains and peaceful natural views.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 8 Andharmanik -->
+
+            <div
+                class="place-card"
+                data-category="river"
+                data-division="barishal">
+
+
+                <div class="place-image">
+
+                    <img
+                        src="images/andharmanik.jpeg"
+                        alt="Andharmanik River">
+
+
+                    <span class="place-category">
+                        River
+                    </span>
+
+                </div>
+
+
+                <div class="place-info">
+
+                    <span class="place-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Patuakhali
+
+                    </span>
+
+
+                    <h3>
+                        Andharmanik River
+                    </h3>
+
+
+                    <p>
+                        A peaceful riverside destination
+                        surrounded by natural beauty.
+                    </p>
+
+
+                    <button
+                        class="details-btn"
+                        data-name="Andharmanik River"
+                        data-location="Patuakhali"
+                        data-type="River"
+                        data-time="November to March"
+                        data-description="Andharmanik River is a peaceful riverside destination surrounded by natural beauty and quiet landscapes.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 9 Boga Lake -->
+
+            <div
+                class="place-card"
+                data-category="hill"
+                data-division="chattogram">
+
+
+                <div class="place-image">
+
+                    <img
+                        src="images/boga-lake.jpeg"
+                        alt="Boga Lake">
+
+
+                    <span class="place-category">
+                        Hills
+                    </span>
+
+                </div>
+
+
+                <div class="place-info">
+
+                    <span class="place-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Bandarban
+
+                    </span>
+
+
+                    <h3>
+                        Boga Lake
+                    </h3>
+
+
+                    <p>
+                        A beautiful natural lake surrounded
+                        by green hills and peaceful scenery.
+                    </p>
+
+
+                    <button
+                        class="details-btn"
+                        data-name="Boga Lake"
+                        data-location="Bandarban"
+                        data-type="Lake"
+                        data-time="November to March"
+                        data-description="Boga Lake is a beautiful natural lake surrounded by green hills and peaceful mountain scenery.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 10 Himchori -->
+
+            <div
+                class="place-card"
+                data-category="beach"
+                data-division="chattogram">
+
+
+                <div class="place-image">
+
+                    <img
+                        src="images/himchori.jpeg"
+                        alt="Himchori">
+
+
+                    <span class="place-category">
+                        Beach
+                    </span>
+
+                </div>
+
+
+                <div class="place-info">
+
+                    <span class="place-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Cox's Bazar
+
+                    </span>
+
+
+                    <h3>
+                        Himchori
+                    </h3>
+
+
+                    <p>
+                        A scenic coastal destination with
+                        green hills, waterfalls and sea views.
+                    </p>
+
+
+                    <button
+                        class="details-btn"
+                        data-name="Himchori"
+                        data-location="Cox's Bazar"
+                        data-type="Coastal"
+                        data-time="November to March"
+                        data-description="Himchori is a scenic coastal destination with green hills, waterfalls and beautiful views of the sea.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 11 Jaflong -->
+
+            <div
+                class="place-card"
+                data-category="river"
+                data-division="sylhet">
+
+
+                <div class="place-image">
+
+                    <img
+                        src="images/jaflong.jpeg"
+                        alt="Jaflong">
+
+
+                    <span class="place-category">
+                        River
+                    </span>
+
+                </div>
+
+
+                <div class="place-info">
+
+                    <span class="place-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Sylhet
+
+                    </span>
+
+
+                    <h3>
+                        Jaflong
+                    </h3>
+
+
+                    <p>
+                        A scenic destination known for hills,
+                        rivers and beautiful natural landscapes.
+                    </p>
+
+
+                    <button
+                        class="details-btn"
+                        data-name="Jaflong"
+                        data-location="Sylhet"
+                        data-type="River & Hills"
+                        data-time="October to March"
+                        data-description="Jaflong is a scenic destination known for its hills, rivers, stones and beautiful natural landscapes.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 12 Nilgiri -->
+
+            <div
+                class="place-card"
+                data-category="hill"
+                data-division="chattogram">
+
+
+                <div class="place-image">
+
+                    <img
+                        src="images/nilgiri.jpeg"
+                        alt="Nilgiri">
+
+
+                    <span class="place-category">
+                        Hills
+                    </span>
+
+                </div>
+
+
+                <div class="place-info">
+
+                    <span class="place-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Bandarban
+
+                    </span>
+
+
+                    <h3>
+                        Nilgiri
+                    </h3>
+
+
+                    <p>
+                        A beautiful hilltop destination with
+                        clouds, mountains and peaceful views.
+                    </p>
+
+
+                    <button
+                        class="details-btn"
+                        data-name="Nilgiri"
+                        data-location="Bandarban"
+                        data-type="Hill"
+                        data-time="November to March"
+                        data-description="Nilgiri is a beautiful hilltop destination known for clouds, mountains, green landscapes and peaceful views.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- 13 Ahsan Manzil -->
+
+            <div
+                class="place-card extra-place"
+                data-category="heritage"
+                data-division="dhaka">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/ahsan-manzil.jpeg"
+                        alt="Ahsan Manzil">
+
+                    <span class="place-category">
+                        Heritage
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Dhaka
+                    </span>
+
+                    <h3>
+                        Ahsan Manzil
+                    </h3>
+
+                    <p>
+                        A historic pink palace and an important
+                        landmark of Old Dhaka.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Ahsan Manzil"
+                        data-location="Dhaka"
+                        data-type="Heritage"
+                        data-time="October to March"
+                        data-description="Ahsan Manzil is a historic palace in Old Dhaka known for its distinctive pink architecture and cultural importance.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 14 Lalbagh Fort -->
+
+            <div
+                class="place-card extra-place"
+                data-category="heritage"
+                data-division="dhaka">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/lalbagh-fort.jpeg"
+                        alt="Lalbagh Fort">
+
+                    <span class="place-category">
+                        Heritage
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Dhaka
+                    </span>
+
+                    <h3>
+                        Lalbagh Fort
+                    </h3>
+
+                    <p>
+                        A historic Mughal-era fort surrounded
+                        by gardens and old architecture.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Lalbagh Fort"
+                        data-location="Dhaka"
+                        data-type="Heritage"
+                        data-time="October to March"
+                        data-description="Lalbagh Fort is a historic Mughal-era fort complex in Old Dhaka featuring gardens, buildings and architectural heritage.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 15 Patenga -->
+
+            <div
+                class="place-card extra-place"
+                data-category="beach"
+                data-division="chattogram">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/patenga.jpeg"
+                        alt="Patenga Beach">
+
+                    <span class="place-category">
+                        Beach
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Chattogram
+                    </span>
+
+                    <h3>
+                        Patenga Beach
+                    </h3>
+
+                    <p>
+                        A popular coastal destination where
+                        visitors can enjoy sea views and sunsets.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Patenga Beach"
+                        data-location="Chattogram"
+                        data-type="Beach"
+                        data-time="November to March"
+                        data-description="Patenga Beach is a coastal destination near Chattogram known for its sea views, open shoreline and sunset scenery.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 16 Sitakunda -->
+
+            <div
+                class="place-card extra-place"
+                data-category="hill"
+                data-division="chattogram">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/sitakunda.jpeg"
+                        alt="Sitakunda">
+
+                    <span class="place-category">
+                        Hills
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Chattogram
+                    </span>
+
+                    <h3>
+                        Sitakunda
+                    </h3>
+
+                    <p>
+                        A green destination known for hills,
+                        forests and natural scenery.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Sitakunda"
+                        data-location="Chattogram"
+                        data-type="Hill"
+                        data-time="November to March"
+                        data-description="Sitakunda is a scenic area of Chattogram known for green hills, forests and natural landscapes.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 17 Guthia Mosque -->
+
+            <div
+                class="place-card extra-place"
+                data-category="heritage"
+                data-division="barishal">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/guthia-mosque.jpeg"
+                        alt="Guthia Mosque">
+
+                    <span class="place-category">
+                        Heritage
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Barishal
+                    </span>
+
+                    <h3>
+                        Guthia Mosque
+                    </h3>
+
+                    <p>
+                        A beautiful mosque complex surrounded
+                        by gardens and peaceful surroundings.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Guthia Mosque"
+                        data-location="Barishal"
+                        data-type="Heritage"
+                        data-time="October to March"
+                        data-description="Guthia Mosque is a well-known architectural landmark in Barishal surrounded by gardens and peaceful surroundings.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 18 Durga Sagar -->
+
+            <div
+                class="place-card extra-place"
+                data-category="river"
+                data-division="barishal">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/durga-sagar.jpeg"
+                        alt="Durga Sagar">
+
+                    <span class="place-category">
+                        River
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Barishal
+                    </span>
+
+                    <h3>
+                        Durga Sagar
+                    </h3>
+
+                    <p>
+                        A large historic pond surrounded by
+                        greenery and peaceful rural scenery.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Durga Sagar"
+                        data-location="Barishal"
+                        data-type="Waterbody"
+                        data-time="October to March"
+                        data-description="Durga Sagar is a historic waterbody in Barishal surrounded by greenery and a peaceful rural environment.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 19 Bichanakandi -->
+
+            <div
+                class="place-card extra-place"
+                data-category="river"
+                data-division="sylhet">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/bichanakandi.jpeg"
+                        alt="Bichanakandi">
+
+                    <span class="place-category">
+                        River
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Sylhet
+                    </span>
+
+                    <h3>
+                        Bichanakandi
+                    </h3>
+
+                    <p>
+                        A scenic natural area known for rocks,
+                        clear water and surrounding hills.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Bichanakandi"
+                        data-location="Sylhet"
+                        data-type="River"
+                        data-time="June to September"
+                        data-description="Bichanakandi is a scenic natural destination in Sylhet known for rocks, flowing water and surrounding hills.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 20 Lalakhal -->
+
+            <div
+                class="place-card extra-place"
+                data-category="river"
+                data-division="sylhet">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/lalakhal.jpeg"
+                        alt="Lalakhal">
+
+                    <span class="place-category">
+                        River
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Sylhet
+                    </span>
+
+                    <h3>
+                        Lalakhal
+                    </h3>
+
+                    <p>
+                        A peaceful river destination famous
+                        for its beautiful water and green hills.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Lalakhal"
+                        data-location="Sylhet"
+                        data-type="River"
+                        data-time="November to March"
+                        data-description="Lalakhal is a beautiful river destination in Sylhet surrounded by green hills and peaceful natural scenery.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 21 Puthia Temple Complex -->
+
+            <div
+                class="place-card extra-place"
+                data-category="heritage"
+                data-division="rajshahi">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/puthia.jpeg"
+                        alt="Puthia Temple Complex">
+
+                    <span class="place-category">
+                        Heritage
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Rajshahi
+                    </span>
+
+                    <h3>
+                        Puthia Temple Complex
+                    </h3>
+
+                    <p>
+                        A historic temple complex known for
+                        beautiful traditional architecture.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Puthia Temple Complex"
+                        data-location="Rajshahi"
+                        data-type="Heritage"
+                        data-time="October to March"
+                        data-description="Puthia Temple Complex is a historic area of Rajshahi known for its temples, architecture and cultural heritage.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 22 Varendra Research Museum -->
+
+            <div
+                class="place-card extra-place"
+                data-category="heritage"
+                data-division="rajshahi">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/varendra-museum.jpeg"
+                        alt="Varendra Research Museum">
+
+                    <span class="place-category">
+                        Heritage
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Rajshahi
+                    </span>
+
+                    <h3>
+                        Varendra Research Museum
+                    </h3>
+
+                    <p>
+                        A cultural museum preserving historical
+                        objects and archaeological collections.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Varendra Research Museum"
+                        data-location="Rajshahi"
+                        data-type="Museum"
+                        data-time="October to March"
+                        data-description="Varendra Research Museum is a major cultural institution in Rajshahi that preserves historical and archaeological collections.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 23 Sixty Dome Mosque -->
+
+            <div
+                class="place-card extra-place"
+                data-category="heritage"
+                data-division="khulna">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/sixty-dome-mosque.jpeg"
+                        alt="Sixty Dome Mosque">
+
+                    <span class="place-category">
+                        Heritage
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Bagerhat
+                    </span>
+
+                    <h3>
+                        Sixty Dome Mosque
+                    </h3>
+
+                    <p>
+                        A historic mosque and one of the most
+                        important heritage sites of Bangladesh.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Sixty Dome Mosque"
+                        data-location="Bagerhat"
+                        data-type="Heritage"
+                        data-time="October to March"
+                        data-description="The Sixty Dome Mosque is a historic architectural landmark in Bagerhat and an important part of the country's heritage.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 24 Sundarbans -->
+
+            <div
+                class="place-card extra-place"
+                data-category="river"
+                data-division="khulna">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/sundarbans.jpeg"
+                        alt="Sundarbans">
+
+                    <span class="place-category">
+                        River
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Khulna
+                    </span>
+
+                    <h3>
+                        Sundarbans
+                    </h3>
+
+                    <p>
+                        The world's largest mangrove forest
+                        with rivers, wildlife and dense greenery.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Sundarbans"
+                        data-location="Khulna"
+                        data-type="Mangrove Forest"
+                        data-time="November to February"
+                        data-description="The Sundarbans is a vast mangrove forest known for its rivers, wildlife, forests and unique natural environment.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 25 Tajhat Palace -->
+
+            <div
+                class="place-card extra-place"
+                data-category="heritage"
+                data-division="rangpur">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/tajhat-palace.jpeg"
+                        alt="Tajhat Palace">
+
+                    <span class="place-category">
+                        Heritage
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Rangpur
+                    </span>
+
+                    <h3>
+                        Tajhat Palace
+                    </h3>
+
+                    <p>
+                        A historic palace featuring beautiful
+                        architecture and cultural heritage.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Tajhat Palace"
+                        data-location="Rangpur"
+                        data-type="Heritage"
+                        data-time="October to March"
+                        data-description="Tajhat Palace is a historic architectural landmark in Rangpur known for its palace design and cultural heritage.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 26 Kantajew Temple -->
+
+            <div
+                class="place-card extra-place"
+                data-category="heritage"
+                data-division="rangpur">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/kantajew-temple.jpeg"
+                        alt="Kantajew Temple">
+
+                    <span class="place-category">
+                        Heritage
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Dinajpur
+                    </span>
+
+                    <h3>
+                        Kantajew Temple
+                    </h3>
+
+                    <p>
+                        A historic terracotta temple known for
+                        its detailed architectural decoration.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Kantajew Temple"
+                        data-location="Dinajpur"
+                        data-type="Heritage"
+                        data-time="October to March"
+                        data-description="Kantajew Temple is a historic terracotta temple in Dinajpur known for its detailed architectural decoration and cultural heritage.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 27 Shashi Lodge -->
+
+            <div
+                class="place-card extra-place"
+                data-category="heritage"
+                data-division="mymensingh">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/shashi-lodge.jpeg"
+                        alt="Shashi Lodge">
+
+                    <span class="place-category">
+                        Heritage
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Mymensingh
+                    </span>
+
+                    <h3>
+                        Shashi Lodge
+                    </h3>
+
+                    <p>
+                        A historic palace known for its
+                        architecture and cultural heritage.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Shashi Lodge"
+                        data-location="Mymensingh"
+                        data-type="Heritage"
+                        data-time="October to March"
+                        data-description="Shashi Lodge is a historic palace in Mymensingh known for its architecture and connection to the cultural history of the region.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- 28 Muktagacha Rajbari -->
+
+            <div
+                class="place-card extra-place"
+                data-category="heritage"
+                data-division="mymensingh">
+
+                <div class="place-image">
+
+                    <img
+                        src="images/muktagacha-rajbari.jpeg"
+                        alt="Muktagacha Rajbari">
+
+                    <span class="place-category">
+                        Heritage
+                    </span>
+
+                </div>
+
+                <div class="place-info">
+
+                    <span class="place-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Mymensingh
+                    </span>
+
+                    <h3>
+                        Muktagacha Rajbari
+                    </h3>
+
+                    <p>
+                        A historic palace complex representing
+                        the heritage of Mymensingh.
+                    </p>
+
+                    <button
+                        class="details-btn"
+                        data-name="Muktagacha Rajbari"
+                        data-location="Mymensingh"
+                        data-type="Heritage"
+                        data-time="October to March"
+                        data-description="Muktagacha Rajbari is a historic palace complex representing the architectural and cultural heritage of Mymensingh.">
+
+                        Explore Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+        <div class="see-more-container">
+
+            <button id="seeMorePlaces" class="see-more-btn">
+                <span id="seeMoreText">
+                    See More Places
+                </span>
+                
+                <i id="seeMoreIcon" class="fa-solid fa-chevron-down"></i>
+            </button>
+
+
+        </div>
+
+
+        <!-- No Result -->
+
+        <p id="noResult" class="no-result">
+
+            <i class="fa-solid fa-location-question"></i>
+
+            No places found. Try another search or category.
+
+        </p>
+
+
+    </section>
+
+
+    <!-- Place Details Modal -->
+
+    <div
+        id="detailsModal"
+        class="details-modal">
+
+
+        <div class="details-box">
+
+
+            <button
+                id="closeDetails"
+                class="close-details">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+
+            <span class="modal-label">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                PLACE DETAILS
+
+            </span>
+
+
+            <h2 id="modalName">
+                Place Name
+            </h2>
+
+
+            <div class="modal-info">
+
+
+                <span>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <strong>
+                        Location:
+                    </strong>
+
+                    <span id="modalLocation"></span>
+
+                </span>
+
+
+                <span>
+
+                    <i class="fa-solid fa-leaf"></i>
+
+                    <strong>
+                        Type:
+                    </strong>
+
+                    <span id="modalType"></span>
+
+                </span>
+
+
+                <span>
+
+                    <i class="fa-solid fa-calendar"></i>
+
+                    <strong>
+                        Best Time:
+                    </strong>
+
+                    <span id="modalTime"></span>
+
+                </span>
+
+            </div>
+
+
+            <p id="modalDescription"></p>
+
+
+            <button
+                id="modalCloseButton"
+                class="modal-close-btn">
+
+                Close
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Explore More -->
+
+    <section class="explore-more">
+
+        <div class="explore-more-content">
+
+
+            <span>
+
+                <i class="fa-solid fa-leaf"></i>
+
+                BEYOND THE ORDINARY
+
+            </span>
+
+
+            <h2>
+                Bangladesh Has More to Explore
+            </h2>
+
+
+            <p>
+                From green hills and peaceful rivers to quiet
+                islands and historic places, discover the beauty
+                that often stays hidden.
+            </p>
+
+
+            <a
+                href="divisions.html"
+                class="explore-more-btn">
+
+                Explore by Division
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+
+        <div class="footer-container">
+
+
+            <div class="footer-about">
+
+                <h3>
+                    Hidden <span>Bangladesh</span>
+                </h3>
+
+
+                <p>
+                    Let's explore the unseen beauty,
+                    culture and heritage of our
+                    beautiful Bangladesh.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+
+                <a href="index.html"> Home </a>
+
+                <a href="explore.html"> Explore Places </a>
+
+                <a href="divisions.html"> Divisions </a>
+
+                <a href="food.html"> Food & Culture </a>
+
+                <a href="travel.html"> Travel Tips </a>
+
+                <a href="about.html"> About </a>
+
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>
+                    Popular Places
+                </h3>
+
+
+                <a href="explore.html">
+                    Boga Lake
+                </a>
+
+
+                <a href="explore.html">
+                    Himchori
+                </a>
+
+
+                <a href="explore.html">
+                    Jaflong
+                </a>
+
+
+                <a href="explore.html">
+                    Nilgiri
+                </a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>
+                    Contact
+                </h3>
+
+
+                <p>
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    info@hiddenbangladesh.com
+
+                </p>
+
+
+                <p>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Bangladesh
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            <p>
+                © 2026 Hidden Bangladesh. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/explore.js"></script>
+
+
+</body>
+
+</html>
