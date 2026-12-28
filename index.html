@@ -1,401 +1,147 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Hidden Bangladesh — Travel App UI Prototype</title>
+    <meta
+      name="description"
+      content="Interactive 18-screen travel mobile app UI prototype exploring hidden and iconic destinations across Bangladesh in plain HTML, CSS, and vanilla JavaScript."
+    />
+    <meta property="og:title" content="Hidden Bangladesh — Travel App UI Prototype" />
+    <meta
+      property="og:description"
+      content="Interactive 18-screen travel mobile app UI prototype exploring hidden and iconic destinations across Bangladesh in plain HTML, CSS, and vanilla JavaScript."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Ambient atmospheric backdrop -->
+    <div class="ambient-stage" aria-hidden="true">
+      <div class="ambient-glow ambient-glow-teal"></div>
+      <div class="ambient-glow ambient-glow-emerald"></div>
+      <div class="ambient-glow ambient-glow-amber"></div>
+    </div>
 
-<head>
-
-    <title>Hidden Bangladesh</title>
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/home.css">
-</head>
-
-<body>
-
-    <!-- Navigation Bar -->
-
-    <nav class="navbar">
-
-        <div class="logo">
-            Hidden <span>Bangladesh</span>
+    <div class="workspace-shell">
+      <!-- Desktop / Drawer 18-Screen Prototype Menu -->
+      <aside class="screen-picker-panel" id="screen-picker-panel" aria-label="18-Screen Prototype Menu">
+        <div class="picker-header">
+          <div class="picker-brand">
+            <span class="picker-logo" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <polygon points="15.5,8.5 13.5,13.5 8.5,15.5 10.5,10.5" fill="currentColor" stroke="none" />
+              </svg>
+            </span>
+            <div>
+              <h1 class="picker-title">Hidden Bangladesh</h1>
+              <p class="picker-subtitle">Travel App UI Prototype · 18 Screens</p>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="picker-close-btn"
+            id="picker-close-btn"
+            aria-label="Close screen menu"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
         </div>
 
-        <ul class="nav-links">
+        <div class="picker-groups" id="screen-picker-list"></div>
 
-            <li>
-                <a href="index.html" class="active">Home</a>
-            </li>
-
-            <li>
-                <a href="explore.html">Explore Places</a>
-            </li>
-
-            <li>
-                <a href="divisions.html">Divisions</a>
-            </li>
-
-            <li>
-                <a href="food.html">Food & Culture</a>
-            </li>
-
-            <li>
-                <a href="travel.html">Travel Tips</a>
-            </li>
-
-            <li>
-                <a href="about.html">About</a>
-            </li>
-
-        </ul>
-
-    </nav>
-
-
-    <!-- Hero Section -->
-
-    <section class="hero">
-
-        <div class="hero-content">
-
-            <h1>
-                Explore the Hidden Beauty of
-                <span>Bangladesh</span>
-            </h1>
-
-            <p>
-                Discover lesser-known places, beautiful nature, rich culture and hidden treasures of Bangladesh.
-            </p>
-
-            <a href="explore.html" class="hero-btn">
-                <i class="fa-solid fa-location-dot"></i>
-                Explore Places
-            </a>
-
+        <div class="picker-footer">
+          <button type="button" class="picker-reset-btn" id="reset-prototype-btn">
+            Restart from Splash
+          </button>
         </div>
+      </aside>
 
-    </section>
+      <!-- Mobile/Tablet floating trigger for the 18-Screen Menu -->
+      <button
+        type="button"
+        class="mobile-picker-trigger"
+        id="mobile-picker-trigger"
+        aria-label="Open 18-screen navigator"
+        aria-expanded="false"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="3" width="7" height="7" rx="1.5" />
+          <rect x="14" y="3" width="7" height="7" rx="1.5" />
+          <rect x="3" y="14" width="7" height="7" rx="1.5" />
+          <rect x="14" y="14" width="7" height="7" rx="1.5" />
+        </svg>
+        <span>18 Screens</span>
+      </button>
 
+      <!-- Backdrop for drawer on tablet/mobile -->
+      <div class="picker-backdrop" id="picker-backdrop" hidden></div>
 
-    <!-- Why Explore Section -->
+      <!-- Realistic Smartphone Frame -->
+      <main class="phone-stage">
+        <div class="phone-bezel" id="phone-bezel">
+          <!-- Hardware side buttons -->
+          <span class="hw-btn hw-mute" aria-hidden="true"></span>
+          <span class="hw-btn hw-vol-up" aria-hidden="true"></span>
+          <span class="hw-btn hw-vol-down" aria-hidden="true"></span>
+          <span class="hw-btn hw-power" aria-hidden="true"></span>
 
-    <section class="why-explore">
+          <div class="phone-screen" id="phone-screen" data-current-screen="splash">
+            <!-- Status Bar & Dynamic Island -->
+            <header class="ios-status-bar" id="ios-status-bar">
+              <span class="status-time" id="status-time">9:41</span>
+              <div class="dynamic-island" aria-hidden="true">
+                <span class="island-camera"></span>
+              </div>
+              <div class="status-icons" aria-hidden="true">
+                <svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor">
+                  <rect x="0" y="7" width="2.4" height="4" rx="0.8" />
+                  <rect x="4" y="5" width="2.4" height="6" rx="0.8" />
+                  <rect x="8" y="2.5" width="2.4" height="8.5" rx="0.8" />
+                  <rect x="12" y="0" width="2.4" height="11" rx="0.8" />
+                </svg>
+                <svg width="14" height="11" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+                  <path d="M1.5 4.2C5.2 0.9 10.8 0.9 14.5 4.2" />
+                  <path d="M4.2 7.1C6.4 5.1 9.6 5.1 11.8 7.1" />
+                  <circle cx="8" cy="10.2" r="1.1" fill="currentColor" stroke="none" />
+                </svg>
+                <svg width="22" height="11" viewBox="0 0 24 12" fill="none">
+                  <rect x="0.75" y="1" width="19.5" height="10" rx="2.6" stroke="currentColor" stroke-width="1.3" opacity="0.85" />
+                  <rect x="2.5" y="2.75" width="15" height="6.5" rx="1.4" fill="currentColor" />
+                  <path d="M21.5 4.2V7.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity="0.7" />
+                </svg>
+              </div>
+            </header>
 
-        <h2>Why Explore Hidden Bangladesh?</h2>
+            <!-- Active Screen Viewport -->
+            <div class="app-viewport" id="app-viewport" tabindex="-1"></div>
 
-        <div class="feature-container">
+            <!-- Persistent Bottom Tab Bar (for main tabs) -->
+            <nav class="bottom-tab-bar" id="bottom-tab-bar" aria-label="Primary App Navigation" hidden></nav>
 
-            <div class="feature-card">
+            <!-- Toast Notification -->
+            <div class="toast-banner" id="toast-banner" role="status" aria-live="polite" hidden></div>
 
-                <div class="feature-icon">
-                    <i class="fa-solid fa-mountain"></i>
-                </div>
-
-                <h3>Offbeat Destinations</h3>
-
-                <p>
-                    Discover beautiful places away from crowded tourist destinations.
-                </p>
-
+            <!-- Home Indicator -->
+            <div class="home-indicator-bar" aria-hidden="true">
+              <span class="home-indicator-pill"></span>
             </div>
-
-
-            <div class="feature-card">
-
-                <div class="feature-icon">
-                    <i class="fa-solid fa-masks-theater"></i>
-                </div>
-
-                <h3>Rich Culture</h3>
-
-                <p>
-                    Experience the traditions, heritage and lifestyle of different regions.
-                </p>
-
-            </div>
-
-
-            <div class="feature-card">
-
-                <div class="feature-icon">
-                    <i class="fa-solid fa-utensils"></i>
-                </div>
-
-                <h3>Local Delicacies</h3>
-
-                <p>
-                    Explore authentic local food and traditional flavors.
-                </p>
-
-            </div>
-
-
-            <div class="feature-card">
-
-                <div class="feature-icon">
-                    <i class="fa-solid fa-camera"></i>
-                </div>
-
-                <h3>Natural Beauty</h3>
-
-                <p>
-                    Enjoy rivers, hills, forests and breathtaking landscapes.
-                </p>
-
-            </div>
-
+          </div>
         </div>
-
-    </section>
-
-
-    <!-- Featured Destinations -->
-
-    <section class="featured">
-
-        <h2>Featured Destinations</h2>
-
-        <div class="destination-container">
-
-
-            <!-- Destination 1 -->
-
-            <div class="destination-card">
-
-                <img src="images/boga-lake.jpeg" alt="Boga Lake">
-
-                <div class="destination-info">
-
-                    <span class="location">Bandarban</span>
-
-                    <h3>Boga Lake</h3>
-
-                    <p>
-                        A beautiful highland lake surrounded by hills and forests.
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <!-- Destination 2 -->
-
-            <div class="destination-card">
-
-                <img src="images/himchori.jpeg" alt="Himchori">
-
-                <div class="destination-info">
-
-                    <span class="location">Cox's Bazar</span>
-
-                    <h3>Himchori</h3>
-
-                    <p>
-                        A peaceful destination with hills, waterfalls and beautiful sea views.
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <!-- Destination 3 -->
-
-            <div class="destination-card">
-
-                <img src="images/jaflong.jpeg" alt="Jaflong">
-
-                <div class="destination-info">
-
-                    <span class="location">Sylhet</span>
-
-                    <h3>Jaflong</h3>
-
-                    <p>
-                        Hills, rivers and stones create a beautiful natural landscape.
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <!-- Destination 4 -->
-
-            <div class="destination-card">
-
-                <img src="images/nilgiri.jpeg" alt="Nilgiri">
-
-                <div class="destination-info">
-
-                    <span class="location">Bandarban</span>
-
-                    <h3>Nilgiri</h3>
-
-                    <p>
-                        A beautiful hill station famous for its view above the clouds.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <a href="explore.html" class="view-btn">
-            View All Places
-        </a>
-
-    </section>
-
-
-    <!-- Statistics Section -->
-
-    <section class="stats">
-
-        <div class="stat-box">
-
-            <i class="fa-solid fa-location-dot"></i>
-
-            <h3>25+</h3>
-
-            <p>Hidden Places</p>
-
-        </div>
-
-
-        <div class="stat-box">
-
-            <i class="fa-solid fa-map"></i>
-
-            <h3>8</h3>
-
-            <p>Divisions</p>
-
-        </div>
-
-
-        <div class="stat-box">
-
-            <i class="fa-solid fa-camera"></i>
-
-            <h3>20+</h3>
-
-            <p>Beautiful Photos</p>
-
-        </div>
-
-
-        <div class="stat-box">
-
-            <i class="fa-solid fa-people-group"></i>
-
-            <h3>Rich</h3>
-
-            <p>Culture & Heritage</p>
-
-        </div>
-
-    </section>
-
-
-    <!-- Footer -->
-
-    <footer>
-
-        <div class="footer-container">
-
-
-            <!-- Footer About -->
-
-            <div class="footer-about">
-
-                <h3>
-                    Hidden <span>Bangladesh</span>
-                </h3>
-
-                <p>
-                    Let's explore the unseen beauty, culture and heritage of our beautiful Bangladesh.
-                </p>
-
-            </div>
-
-
-            <!-- Quick Links -->
-
-            <div class="footer-links">
-
-                <h3>Quick Links</h3>
-
-                <a href="explore.html">Explore Places</a>
-
-                <a href="divisions.html">Divisions</a>
-
-                <a href="food.html">Food & Culture</a>
-
-                <a href="travel.html">Travel Tips</a>
-
-                <a href="about.html">About</a>
-
-            </div>
-
-
-            <!-- Popular Places -->
-
-            <div class="footer-links">
-
-                <h3>Popular Places</h3>
-
-                <a href="details.html">Boga Lake</a>
-
-                <a href="details.html">Himchori</a>
-
-                <a href="details.html">Jaflong</a>
-
-                <a href="details.html">Nilgiri</a>
-
-            </div>
-
-
-            <!-- Contact -->
-
-            <div class="footer-contact">
-
-                <h3>Contact</h3>
-
-                <p>
-                    <i class="fa-solid fa-envelope"></i>
-                    info@hiddenbangladesh.com
-                </p>
-
-                <p>
-                    <i class="fa-solid fa-location-dot"></i>
-                    Bangladesh
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <!-- Copyright -->
-
-        <div class="copyright">
-
-            <p>
-                © 2026 Hidden Bangladesh. All rights reserved.
-            </p>
-
-        </div>
-
-    </footer>
-
-
-    <script src="js/script.js"></script>
-
-</body>
-
+      </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
 </html>
