@@ -1,4 +1,11 @@
-import { IMG } from './images-data.js';
+const IMG = {
+  sajek: 'images/sajek.jpg',
+  tanguar: 'images/tanguar.jpg',
+  bandarban: 'images/bandarban.jpg',
+  saintmartin: 'images/saintmartin.jpg',
+  ratargul: 'images/ratargul.jpg',
+  heritage: 'images/heritage.jpg',
+};
 
 /**
  * Hidden Bangladesh — Pure Domain Data & Business Logic (Framework-free ES Module)
